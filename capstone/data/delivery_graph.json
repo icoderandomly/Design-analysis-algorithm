@@ -1,0 +1,58 @@
+{
+    "Depot": {
+        "North Point": 4,
+        "Lake View": 6,
+        "Green Park": 7,
+        "City Centre": 5,
+        "Hill Road": 9,
+        "West End": 8
+    },
+    "North Point": {
+        "Depot": 4,
+        "Lake View": 3,
+        "Green Park": 6,
+        "City Centre": 5,
+        "Hill Road": 10,
+        "West End": 7
+    },
+    "Lake View": {
+        "Depot": 6,
+        "North Point": 3,
+        "Green Park": 4,
+        "City Centre": 4,
+        "Hill Road": 7,
+        "West End": 6
+    },
+    "Green Park": {
+        "Depot": 7,
+        "North Point": 6,
+        "Lake View": 4,
+        "City Centre": 3,
+        "Hill Road": 5,
+        "West End": 8
+    },
+    "City Centre": {
+        "Depot": 5,
+        "North Point": 5,
+        "Lake View": 4,
+        "Green Park": 3,
+        "Hill Road": 4,
+        "West End": 5
+    },
+    "Hill Road": {
+        "Depot": 9,
+        "North Point": 10,
+        "Lake View": 7,
+        "Green Park": 5,
+        "City Centre": 4,
+        "West End": 3
+    },
+    "West End": {
+        "Depot": 8,
+        "North Point": 7,
+        "Lake View": 6,
+        "Green Park": 8,
+        "City Centre": 5,
+        "Hill Road": 3
+    }
+}

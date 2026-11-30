@@ -1,0 +1,7 @@
+id,destination,weight,priority,deadline
+P101,North Point,5,9,2
+P102,Lake View,4,7,1
+P103,Green Park,8,10,3
+P104,City Centre,3,6,2
+P105,Hill Road,6,8,4
+P106,West End,2,5,1
